@@ -1,0 +1,6 @@
+rules:
+  - id: vsh-sqli
+    pattern: cursor.execute($QUERY)
+    message: SQL Injection detected
+    languages: [python]
+    severity: ERROR
